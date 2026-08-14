@@ -8,7 +8,7 @@ public class Main {
             try {
                 UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
             } catch (Exception ignored) {
-                // Nếu không set được look and feel hệ thống thì dùng mặc định
+                // Nếu không set được look and feel hệ thống thì dùng mặc định 1
             }
             new MainFrame().setVisible(true);
         });
